@@ -43,6 +43,6 @@ single environment and compare what drives success in each league.
    recent-form vs. win rate.
 
 ## Repository contents
-dsc490_hockey_capstone.ipynb # main analysis notebook
-requirements.txt # Python dependencies
-README.md
+- dsc490_hockey_capstone.ipynb # main analysis notebook
+- requirements.txt # Python dependencies
+- README.md
