@@ -42,6 +42,7 @@ single environment and compare what drives success in each league.
 
 ## Repository contents
 - dsc490_hockey_capstone.ipynb
+- corriette_hockey_capstone_presentation_dsc490.pdf
 - corriette_hockey_capstone_report_dsc490.pdf
 - requirements.txt
 - README.md
