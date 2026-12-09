@@ -1,9 +1,9 @@
 # DSC 490 Hockey Capstone
 ## PWHL vs NHL — What Predicts Winning in Women's Professional Hockey?
 
-An independent study analyzing Professional Women's Hockey League (PWHL) game data,
-with the National Hockey League (NHL) included as a reference benchmark. The project
-asks whether certain factors that predict winning in the PWHL.
+An independent study analyzing Professional Women's Hockey League (PWHL) game data. 
+The project asks whether certain factors that predict winning in the PWHL and
+analysis on certain features reveals trends or viable information.
 
 ## Motivation
 
