@@ -3,9 +3,7 @@
 
 An independent study analyzing Professional Women's Hockey League (PWHL) game data,
 with the National Hockey League (NHL) included as a reference benchmark. The project
-asks whether the factors that predict winning in the PWHL match those in the NHL,
-and whether publicly available hockey analytics — developed largely on men's
-professional data — transfer to the women's game.
+asks whether certain factors that predict winning in the PWHL.
 
 ## Motivation
 
